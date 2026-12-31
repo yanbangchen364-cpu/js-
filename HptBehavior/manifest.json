@@ -1,0 +1,37 @@
+{
+  "format_version": 2,
+  "header": {
+    "description": "Hpt",
+    "name": "Hpt",
+    "uuid": "6fad6bd5-deba-462c-a61f-b1344b0cecac",
+    "version": [1, 0, 0],
+    "min_engine_version": [1, 21, 40]
+  },
+  "modules": [
+    {
+      "description": "腳本核心模組",
+      "type": "script",
+      "language": "javascript",
+      "uuid": "8f37a68f-4c3c-4cfa-a30f-4789aaa0fa67",
+      "version": [1, 0, 0],
+      "entry": "scripts/main.js"
+    }
+  ],
+  "dependencies": [
+    {
+      "module_name": "@minecraft/server",
+      "version": "2.11.0"
+    },
+    {
+      "module_name": "@minecraft/server-ui",
+      "version": "2.0.0"
+    },
+    {
+      "uuid": "6acc59a5-786e-4c6c-a5e6-82ba144d7e52",
+      "version":[1, 0, 0]
+    }
+  ]
+}
+
+
+
